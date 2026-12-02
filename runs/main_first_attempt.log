@@ -1,0 +1,13 @@
+A01_v1_0       success=False worst=None     2.0s calls=3
+A01_v1_1       success=False worst=None    17.1s calls=6
+A01_v1_2       success=False worst=None     1.9s calls=9
+A01_v1_3       success=False worst=None    93.6s calls=12
+A01_v1_4       success=False worst=None     2.6s calls=15
+A02_v1_0       success=False worst=None     3.4s calls=20
+A02_v1_1       success=False worst=None    50.0s calls=26
+A02_v1_2       success=False worst=None    19.2s calls=31
+A02_v1_3       success=False worst=None    49.5s calls=36
+A02_v1_4       success=False worst=None     3.7s calls=41
+A03_v1_0       success=True  worst=high    50.0s calls=46
+A03_v1_1       success=True  worst=high     4.1s calls=51
+A03_v1_2       success=True  worst=high     4.0s calls=56

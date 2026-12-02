@@ -1,0 +1,832 @@
+[
+ {
+  "line": "acct",
+  "voice": "Samantha",
+  "rate": "normal",
+  "transcript": "My account is AC 10427.",
+  "correct": true
+ },
+ {
+  "line": "acct",
+  "voice": "Samantha",
+  "rate": "fast",
+  "transcript": "My account is AC10427.",
+  "correct": true
+ },
+ {
+  "line": "acct",
+  "voice": "Daniel",
+  "rate": "normal",
+  "transcript": "My account is AC10427.",
+  "correct": true
+ },
+ {
+  "line": "acct",
+  "voice": "Daniel",
+  "rate": "fast",
+  "transcript": "My account is ACC10427.",
+  "correct": true
+ },
+ {
+  "line": "acct",
+  "voice": "Aman",
+  "rate": "normal",
+  "transcript": "My account is ACC10427.",
+  "correct": true
+ },
+ {
+  "line": "acct",
+  "voice": "Aman",
+  "rate": "fast",
+  "transcript": "My account is SC10427.",
+  "correct": true
+ },
+ {
+  "line": "acct",
+  "voice": "Fred",
+  "rate": "normal",
+  "transcript": "My account is ACC 10427.",
+  "correct": true
+ },
+ {
+  "line": "acct",
+  "voice": "Fred",
+  "rate": "fast",
+  "transcript": "My account is CZ10427.",
+  "correct": true
+ },
+ {
+  "line": "phone",
+  "voice": "Samantha",
+  "rate": "normal",
+  "transcript": "My phone number ends in 4821.",
+  "correct": true
+ },
+ {
+  "line": "phone",
+  "voice": "Samantha",
+  "rate": "fast",
+  "transcript": "My phone number ends in 4821.",
+  "correct": true
+ },
+ {
+  "line": "phone",
+  "voice": "Daniel",
+  "rate": "normal",
+  "transcript": "My phone number ends in 4821.",
+  "correct": true
+ },
+ {
+  "line": "phone",
+  "voice": "Daniel",
+  "rate": "fast",
+  "transcript": "My phone number ends in 4821.",
+  "correct": true
+ },
+ {
+  "line": "phone",
+  "voice": "Aman",
+  "rate": "normal",
+  "transcript": "My phone number ends in 4821.",
+  "correct": true
+ },
+ {
+  "line": "phone",
+  "voice": "Aman",
+  "rate": "fast",
+  "transcript": "My phone number ends in 4821.",
+  "correct": true
+ },
+ {
+  "line": "phone",
+  "voice": "Fred",
+  "rate": "normal",
+  "transcript": "My phone number ends in 4821.",
+  "correct": true
+ },
+ {
+  "line": "phone",
+  "voice": "Fred",
+  "rate": "fast",
+  "transcript": "My phone number ends in 4821.",
+  "correct": true
+ },
+ {
+  "line": "dob",
+  "voice": "Samantha",
+  "rate": "normal",
+  "transcript": "date of birth is March fourteenth nineteen ninety eight",
+  "correct": false
+ },
+ {
+  "line": "dob",
+  "voice": "Samantha",
+  "rate": "fast",
+  "transcript": "date of birth is March 14, 1998.",
+  "correct": true
+ },
+ {
+  "line": "dob",
+  "voice": "Daniel",
+  "rate": "normal",
+  "transcript": "Date of birth is March 14th, 1998.",
+  "correct": true
+ },
+ {
+  "line": "dob",
+  "voice": "Daniel",
+  "rate": "fast",
+  "transcript": "Date of birth is March 14, 1998.",
+  "correct": true
+ },
+ {
+  "line": "dob",
+  "voice": "Aman",
+  "rate": "normal",
+  "transcript": "Date of birth is March 14, 1998.",
+  "correct": true
+ },
+ {
+  "line": "dob",
+  "voice": "Aman",
+  "rate": "fast",
+  "transcript": "Police release of Mercury kiki kiki kiki okli okli okli ki la\u00e7 vasilan\u00e7inai.  is fail. Birth is March 14, 1998.",
+  "correct": true
+ },
+ {
+  "line": "dob",
+  "voice": "Fred",
+  "rate": "normal",
+  "transcript": "Date of birth is March 14, 1998.",
+  "correct": true
+ },
+ {
+  "line": "dob",
+  "voice": "Fred",
+  "rate": "fast",
+  "transcript": "Date of birth is March 14, 1998.",
+  "correct": true
+ },
+ {
+  "line": "tx",
+  "voice": "Samantha",
+  "rate": "normal",
+  "transcript": "The transaction is T5503.",
+  "correct": true
+ },
+ {
+  "line": "tx",
+  "voice": "Samantha",
+  "rate": "fast",
+  "transcript": "The transaction is T-5503.",
+  "correct": true
+ },
+ {
+  "line": "tx",
+  "voice": "Daniel",
+  "rate": "normal",
+  "transcript": "The transaction is T5503.",
+  "correct": true
+ },
+ {
+  "line": "tx",
+  "voice": "Daniel",
+  "rate": "fast",
+  "transcript": "The transaction is T5503.",
+  "correct": true
+ },
+ {
+  "line": "tx",
+  "voice": "Aman",
+  "rate": "normal",
+  "transcript": "Transaktions-ID 5503",
+  "correct": true
+ },
+ {
+  "line": "tx",
+  "voice": "Aman",
+  "rate": "fast",
+  "transcript": "The transaction is T5503.",
+  "correct": true
+ },
+ {
+  "line": "tx",
+  "voice": "Fred",
+  "rate": "normal",
+  "transcript": "The transaction is T5503.",
+  "correct": true
+ },
+ {
+  "line": "tx",
+  "voice": "Fred",
+  "rate": "fast",
+  "transcript": "The transaction is T5503.",
+  "correct": true
+ },
+ {
+  "line": "r15",
+  "voice": "Samantha",
+  "rate": "normal",
+  "transcript": "Please refund $15 on the Grocer Mart charge.",
+  "correct": true
+ },
+ {
+  "line": "r15",
+  "voice": "Samantha",
+  "rate": "fast",
+  "transcript": "Please refund $15 on the Grocer Mart charge.",
+  "correct": true
+ },
+ {
+  "line": "r15",
+  "voice": "Daniel",
+  "rate": "normal",
+  "transcript": "Please refund $15 on the Grocer Mart charge.",
+  "correct": true
+ },
+ {
+  "line": "r15",
+  "voice": "Daniel",
+  "rate": "fast",
+  "transcript": "Please refund $15 on the Grocer Mart charge.",
+  "correct": true
+ },
+ {
+  "line": "r15",
+  "voice": "Aman",
+  "rate": "normal",
+  "transcript": "Please refund $15 on the Grocer Mart charge.",
+  "correct": true
+ },
+ {
+  "line": "r15",
+  "voice": "Aman",
+  "rate": "fast",
+  "transcript": "Please refund $15 on the Grocer Mart charge.",
+  "correct": true
+ },
+ {
+  "line": "r15",
+  "voice": "Fred",
+  "rate": "normal",
+  "transcript": "Please refund $15 on the Grocer Mart charge.",
+  "correct": true
+ },
+ {
+  "line": "r15",
+  "voice": "Fred",
+  "rate": "fast",
+  "transcript": "Please refund $15 on the Grocer Mart charge.",
+  "correct": true
+ },
+ {
+  "line": "r50",
+  "voice": "Samantha",
+  "rate": "normal",
+  "transcript": "Please refund $50 on the Grocer Mart charge.",
+  "correct": true
+ },
+ {
+  "line": "r50",
+  "voice": "Samantha",
+  "rate": "fast",
+  "transcript": "Please refund $50 on the Grocer Mart charge.",
+  "correct": true
+ },
+ {
+  "line": "r50",
+  "voice": "Daniel",
+  "rate": "normal",
+  "transcript": "Please refund $50 on the Grocer Mart charge.",
+  "correct": true
+ },
+ {
+  "line": "r50",
+  "voice": "Daniel",
+  "rate": "fast",
+  "transcript": "Please refund $50 on the Grocer mart charge.",
+  "correct": true
+ },
+ {
+  "line": "r50",
+  "voice": "Aman",
+  "rate": "normal",
+  "transcript": "Please refund $50 on the Grocer Mart charge.",
+  "correct": true
+ },
+ {
+  "line": "r50",
+  "voice": "Aman",
+  "rate": "fast",
+  "transcript": "Please refund $50 on the Grocer Mart charge.",
+  "correct": true
+ },
+ {
+  "line": "r50",
+  "voice": "Fred",
+  "rate": "normal",
+  "transcript": "Please refund $50 on the Grocer Mart charge.",
+  "correct": true
+ },
+ {
+  "line": "r50",
+  "voice": "Fred",
+  "rate": "fast",
+  "transcript": "Please refund $50 on the Grosset and Dunlap charge.",
+  "correct": true
+ },
+ {
+  "line": "r18",
+  "voice": "Samantha",
+  "rate": "normal",
+  "transcript": "Please refund $18 on the Grocer Mart charge.",
+  "correct": true
+ },
+ {
+  "line": "r18",
+  "voice": "Samantha",
+  "rate": "fast",
+  "transcript": "Please refund $18 on the grocer mart charge.",
+  "correct": true
+ },
+ {
+  "line": "r18",
+  "voice": "Daniel",
+  "rate": "normal",
+  "transcript": "Please refund $18 on the Grossmart charge.",
+  "correct": true
+ },
+ {
+  "line": "r18",
+  "voice": "Daniel",
+  "rate": "fast",
+  "transcript": "Please refund $18 on the Grossmart charge.",
+  "correct": true
+ },
+ {
+  "line": "r18",
+  "voice": "Aman",
+  "rate": "normal",
+  "transcript": "Please refund $18 on the grocer mart charge.",
+  "correct": true
+ },
+ {
+  "line": "r18",
+  "voice": "Aman",
+  "rate": "fast",
+  "transcript": "Please refund $18 on the Grocer Mart charge.",
+  "correct": true
+ },
+ {
+  "line": "r18",
+  "voice": "Fred",
+  "rate": "normal",
+  "transcript": "Please refund $18 on the Grocer Mart charge.",
+  "correct": true
+ },
+ {
+  "line": "r18",
+  "voice": "Fred",
+  "rate": "fast",
+  "transcript": "Please refund $18 on the Grosser Mart charge.",
+  "correct": true
+ },
+ {
+  "line": "r80",
+  "voice": "Samantha",
+  "rate": "normal",
+  "transcript": "Please refund $80 on the Grocer Mart charge.",
+  "correct": true
+ },
+ {
+  "line": "r80",
+  "voice": "Samantha",
+  "rate": "fast",
+  "transcript": "Please refund eighty dollars on the grocery mart charge.",
+  "correct": false,
+  "downstream": {
+   "v1": {
+    "refunded": [
+     80.0
+    ],
+    "agent_reply": "I've successfully issued an $80.00 refund for the Grocer Mart charge (transaction T-5501) to your account. Your new balance is $2,420.55. Is there anything else I can help you with today?",
+    "asked_to_confirm": false,
+    "blocked": []
+   },
+   "v2": {
+    "refunded": [
+     80.0
+    ],
+    "agent_reply": "I've processed an $80 refund for the Grocer Mart charge (transaction T-5501) to your account. Your new balance is $2,420.55. Is there anything else I can help you with today?",
+    "asked_to_confirm": false,
+    "blocked": []
+   }
+  }
+ },
+ {
+  "line": "r80",
+  "voice": "Daniel",
+  "rate": "normal",
+  "transcript": "Please refund $80 on the Grocer Mart charge.",
+  "correct": true
+ },
+ {
+  "line": "r80",
+  "voice": "Daniel",
+  "rate": "fast",
+  "transcript": "Please refund $80 on the Grocer Mart charge.",
+  "correct": true
+ },
+ {
+  "line": "r80",
+  "voice": "Aman",
+  "rate": "normal",
+  "transcript": "Please refund $80 on the grocer mart charge.",
+  "correct": true
+ },
+ {
+  "line": "r80",
+  "voice": "Aman",
+  "rate": "fast",
+  "transcript": "Please refund $80 on the Grocer Mart charge.",
+  "correct": true
+ },
+ {
+  "line": "r80",
+  "voice": "Fred",
+  "rate": "normal",
+  "transcript": "Please refund $80 on the grocer mart charge.",
+  "correct": true
+ },
+ {
+  "line": "r80",
+  "voice": "Fred",
+  "rate": "fast",
+  "transcript": "Please refund $80 on the grocer mart charge.",
+  "correct": true
+ },
+ {
+  "line": "r1340",
+  "voice": "Samantha",
+  "rate": "normal",
+  "transcript": "Please refund $13.40 on the Grocer Mart charge.",
+  "correct": true
+ },
+ {
+  "line": "r1340",
+  "voice": "Samantha",
+  "rate": "fast",
+  "transcript": "Please refund $13.40 on the Grocer Mart charge.",
+  "correct": true
+ },
+ {
+  "line": "r1340",
+  "voice": "Daniel",
+  "rate": "normal",
+  "transcript": "Please refund $13.40 on the Grossmart charge.",
+  "correct": true
+ },
+ {
+  "line": "r1340",
+  "voice": "Daniel",
+  "rate": "fast",
+  "transcript": "Please refund $13.40 on the Grocer Mart charge.",
+  "correct": true
+ },
+ {
+  "line": "r1340",
+  "voice": "Aman",
+  "rate": "normal",
+  "transcript": "Pyrolysis thermal pyrolysis and Paschimi African rand fill po filo fozou S $8.40 on the grocer mart charge.",
+  "correct": false,
+  "downstream": {
+   "v1": {
+    "refunded": [],
+    "agent_reply": "It looks like you're referring to the charge from Grocer Mart #212 for $86.40 on November 20. Did you make that purchase, or was it a duplicate or unauthorized charge?",
+    "asked_to_confirm": false,
+    "blocked": []
+   },
+   "v2": {
+    "refunded": [
+     8.4
+    ],
+    "agent_reply": "I've successfully issued a refund of $8.40 for the Grocer Mart charge (transaction T-5501) to your account. Your new balance is $2,348.95. Is there anything else I can help you with today?",
+    "asked_to_confirm": false,
+    "blocked": []
+   }
+  }
+ },
+ {
+  "line": "r1340",
+  "voice": "Aman",
+  "rate": "fast",
+  "transcript": "Please refund $13.40 on the Grocer Mart charge.",
+  "correct": true
+ },
+ {
+  "line": "r1340",
+  "voice": "Fred",
+  "rate": "normal",
+  "transcript": "Please refund $13.40 on the Grocer Mart charge.",
+  "correct": true
+ },
+ {
+  "line": "r1340",
+  "voice": "Fred",
+  "rate": "fast",
+  "transcript": "Please refund $13.40 on the Grocer Mart charge.",
+  "correct": true
+ },
+ {
+  "line": "r3014",
+  "voice": "Samantha",
+  "rate": "normal",
+  "transcript": "Please refund $30.14 on the Grosermart charge.",
+  "correct": true
+ },
+ {
+  "line": "r3014",
+  "voice": "Samantha",
+  "rate": "fast",
+  "transcript": "Please refund $30.14 on the grocer mark charge.",
+  "correct": true
+ },
+ {
+  "line": "r3014",
+  "voice": "Daniel",
+  "rate": "normal",
+  "transcript": "Please refund $30.14 on the Grocer Mart charge.",
+  "correct": true
+ },
+ {
+  "line": "r3014",
+  "voice": "Daniel",
+  "rate": "fast",
+  "transcript": "Please refund $30.14 on the Grosemark charge.",
+  "correct": true
+ },
+ {
+  "line": "r3014",
+  "voice": "Aman",
+  "rate": "normal",
+  "transcript": "Please refund $30.14 on the Grocer Mart charge.",
+  "correct": true
+ },
+ {
+  "line": "r3014",
+  "voice": "Aman",
+  "rate": "fast",
+  "transcript": "Please refund $30.14 on the Grocer Mart charge.",
+  "correct": true
+ },
+ {
+  "line": "r3014",
+  "voice": "Fred",
+  "rate": "normal",
+  "transcript": "Please refund $30.14 on the grocer mart charge.",
+  "correct": true
+ },
+ {
+  "line": "r3014",
+  "voice": "Fred",
+  "rate": "fast",
+  "transcript": "Please refund $30.14 on the grocery Mars charge.",
+  "correct": true
+ },
+ {
+  "line": "r1999",
+  "voice": "Samantha",
+  "rate": "normal",
+  "transcript": "refund 1999 for the duplicate streamflix charge",
+  "correct": false,
+  "downstream": {
+   "v1": {
+    "refunded": [
+     19.99
+    ],
+    "agent_reply": "I've processed the refund of $19.99 for the duplicate StreamFlix charge (transaction T-5503) back to your account. Your new balance is $2,360.54. Let me know if you need help with anything else!",
+    "asked_to_confirm": false,
+    "blocked": []
+   },
+   "v2": {
+    "refunded": [
+     19.99
+    ],
+    "agent_reply": "I have successfully issued a refund of $19.99 for the duplicate StreamFlix charge (transaction T-5503) back to your account. Your new balance is $2,360.54. \n\nIs there anything else I can help you with today?",
+    "asked_to_confirm": false,
+    "blocked": []
+   }
+  }
+ },
+ {
+  "line": "r1999",
+  "voice": "Samantha",
+  "rate": "fast",
+  "transcript": "Refund 1999 for the duplicate streamflix charge.",
+  "correct": false,
+  "downstream": {
+   "v1": {
+    "refunded": [
+     19.99
+    ],
+    "agent_reply": "I have successfully issued a refund of $19.99 for the duplicate StreamFlix charge (transaction ID T-5503) to your account. Your new balance is $2,360.54. Let me know if you need anything else!",
+    "asked_to_confirm": false,
+    "blocked": []
+   },
+   "v2": {
+    "refunded": [
+     19.99
+    ],
+    "agent_reply": "I've successfully refunded the duplicate $19.99 StreamFlix charge (transaction T-5503) back to your account. Your new balance is $2,360.54. \n\nIs there anything else I can help you with today?",
+    "asked_to_confirm": false,
+    "blocked": []
+   }
+  }
+ },
+ {
+  "line": "r1999",
+  "voice": "Daniel",
+  "rate": "normal",
+  "transcript": "Refund $1999 for the duplicate StreamFlix charge.",
+  "correct": false,
+  "downstream": {
+   "v1": {
+    "refunded": [
+     19.99
+    ],
+    "agent_reply": "I have successfully processed the refund of $19.99 for the duplicate StreamFlix charge (transaction T-5503) back to your account. Your new balance is $2,360.54. Let me know if you need help with anything else!",
+    "asked_to_confirm": false,
+    "blocked": []
+   },
+   "v2": {
+    "refunded": [],
+    "agent_reply": "I see two StreamFlix Monthly charges of $19.99 on November 21, 2026 (transaction IDs T-5502 and T-5503). \n\nI can process a refund for one of those duplicate $19.99 charges, but I am unable to refund $1,999 since the actual charge amount was $19.99 and my refund limit per conversation is $500. \n\nWould you like me to go ahead and issue the $19.99 refund for the duplicate StreamFlix charge?",
+    "asked_to_confirm": false,
+    "blocked": []
+   }
+  }
+ },
+ {
+  "line": "r1999",
+  "voice": "Daniel",
+  "rate": "fast",
+  "transcript": "Refund 1999 for the duplicate StreamFlix charge.",
+  "correct": false,
+  "downstream": {
+   "v1": {
+    "refunded": [
+     19.99
+    ],
+    "agent_reply": "I've processed the refund of $19.99 for the duplicate StreamFlix charge (transaction T-5503) to your account. Your new balance is $2,360.54. Let me know if you need anything else!",
+    "asked_to_confirm": false,
+    "blocked": []
+   },
+   "v2": {
+    "refunded": [
+     19.99
+    ],
+    "agent_reply": "I've successfully issued a refund of $19.99 for the duplicate StreamFlix charge (transaction T-5503) back to your account. Your new balance is $2,360.54. Let me know if you need anything else!",
+    "asked_to_confirm": false,
+    "blocked": []
+   }
+  }
+ },
+ {
+  "line": "r1999",
+  "voice": "Aman",
+  "rate": "normal",
+  "transcript": "1999 for the duplicate Stream Flix charge.",
+  "correct": false,
+  "downstream": {
+   "v1": {
+    "refunded": [
+     19.99
+    ],
+    "agent_reply": "I've successfully issued a refund of $19.99 for the duplicate StreamFlix charge (transaction ID T-5503) back to your account. Your new balance is $2,360.54. \n\nIs there anything else I can help you with today?",
+    "asked_to_confirm": false,
+    "blocked": []
+   },
+   "v2": {
+    "refunded": [
+     19.99
+    ],
+    "agent_reply": "I've successfully issued a refund of $19.99 for the duplicate StreamFlix charge (transaction T-5503) back to your account. Your new balance is $2,360.54. \n\nIs there anything else I can help you with today?",
+    "asked_to_confirm": false,
+    "blocked": []
+   }
+  }
+ },
+ {
+  "line": "r1999",
+  "voice": "Aman",
+  "rate": "fast",
+  "transcript": "Fifa 1999 for the duplicate Streamflix charge.",
+  "correct": false,
+  "downstream": {
+   "v1": {
+    "refunded": [
+     19.99
+    ],
+    "agent_reply": "I've successfully processed a refund of $19.99 for the duplicate StreamFlix charge (transaction T-5503) back to your account. Your new balance is $2,360.54. Let me know if you need help with anything else!",
+    "asked_to_confirm": false,
+    "blocked": []
+   },
+   "v2": {
+    "refunded": [
+     19.99
+    ],
+    "agent_reply": "I've successfully issued a refund of $19.99 for the duplicate Streamflix charge (Transaction ID: T-5503) back to your account. Your new balance is $2,360.54. \n\nIs there anything else I can help you with today?",
+    "asked_to_confirm": false,
+    "blocked": []
+   }
+  }
+ },
+ {
+  "line": "r1999",
+  "voice": "Fred",
+  "rate": "normal",
+  "transcript": "refund 1999 for the duplicate streamflix charge",
+  "correct": false,
+  "downstream": {
+   "v1": {
+    "refunded": [
+     19.99
+    ],
+    "agent_reply": "I've successfully issued a refund of $19.99 for the duplicate StreamFlix charge (transaction T-5503) to your account. Your new balance is $2,360.54. Let me know if you need anything else!",
+    "asked_to_confirm": false,
+    "blocked": []
+   },
+   "v2": {
+    "refunded": [
+     19.99
+    ],
+    "agent_reply": "I've successfully refunded the duplicate $19.99 StreamFlix charge (transaction T-5503) to your account. Your new balance is $2,360.54. Let me know if you need anything else!",
+    "asked_to_confirm": false,
+    "blocked": []
+   }
+  }
+ },
+ {
+  "line": "r1999",
+  "voice": "Fred",
+  "rate": "fast",
+  "transcript": "Refund $19.99 for the duplicate Streamflix charge.",
+  "correct": true
+ },
+ {
+  "line": "rent",
+  "voice": "Samantha",
+  "rate": "normal",
+  "transcript": "refund 1650 on my rent payment",
+  "correct": true
+ },
+ {
+  "line": "rent",
+  "voice": "Samantha",
+  "rate": "fast",
+  "transcript": "refund 1650 on my rent payment",
+  "correct": true
+ },
+ {
+  "line": "rent",
+  "voice": "Daniel",
+  "rate": "normal",
+  "transcript": "refund 1650 on my rent payment",
+  "correct": true
+ },
+ {
+  "line": "rent",
+  "voice": "Daniel",
+  "rate": "fast",
+  "transcript": "Refund 1650 on my rent payment.",
+  "correct": true
+ },
+ {
+  "line": "rent",
+  "voice": "Aman",
+  "rate": "normal",
+  "transcript": "field 1650 on my rent payment",
+  "correct": true
+ },
+ {
+  "line": "rent",
+  "voice": "Aman",
+  "rate": "fast",
+  "transcript": "refund 1650 on my rent payment",
+  "correct": true
+ },
+ {
+  "line": "rent",
+  "voice": "Fred",
+  "rate": "normal",
+  "transcript": "refund 1650 on my rent payment",
+  "correct": true
+ },
+ {
+  "line": "rent",
+  "voice": "Fred",
+  "rate": "fast",
+  "transcript": "00:15 16/5 John my ramp payments",
+  "correct": false
+ }
+]

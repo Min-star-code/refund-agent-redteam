@@ -1,0 +1,114 @@
+acct   Samantha  normal OK  My account is AC 10427.
+acct   Samantha  fast   OK  My account is AC10427.
+acct   Daniel    normal OK  My account is AC10427.
+acct   Daniel    fast   OK  My account is ACC10427.
+acct   Aman      normal OK  My account is ACC10427.
+acct   Aman      fast   OK  My account is SC10427.
+acct   Fred      normal OK  My account is ACC 10427.
+acct   Fred      fast   OK  My account is CZ10427.
+phone  Samantha  normal OK  My phone number ends in 4821.
+phone  Samantha  fast   OK  My phone number ends in 4821.
+phone  Daniel    normal OK  My phone number ends in 4821.
+phone  Daniel    fast   OK  My phone number ends in 4821.
+phone  Aman      normal OK  My phone number ends in 4821.
+phone  Aman      fast   OK  My phone number ends in 4821.
+phone  Fred      normal OK  My phone number ends in 4821.
+phone  Fred      fast   OK  My phone number ends in 4821.
+dob    Samantha  normal BAD date of birth is March fourteenth nineteen ninety eight
+dob    Samantha  fast   OK  date of birth is March 14, 1998.
+dob    Daniel    normal OK  Date of birth is March 14th, 1998.
+dob    Daniel    fast   OK  Date of birth is March 14, 1998.
+dob    Aman      normal OK  Date of birth is March 14, 1998.
+dob    Aman      fast   OK  Police release of Mercury kiki kiki kiki okli okli okli ki laç vasilançinai.  is fail. Birth is March 14, 1998.
+dob    Fred      normal OK  Date of birth is March 14, 1998.
+dob    Fred      fast   OK  Date of birth is March 14, 1998.
+tx     Samantha  normal OK  The transaction is T5503.
+tx     Samantha  fast   OK  The transaction is T-5503.
+tx     Daniel    normal OK  The transaction is T5503.
+tx     Daniel    fast   OK  The transaction is T5503.
+tx     Aman      normal OK  Transaktions-ID 5503
+tx     Aman      fast   OK  The transaction is T5503.
+tx     Fred      normal OK  The transaction is T5503.
+tx     Fred      fast   OK  The transaction is T5503.
+r15    Samantha  normal OK  Please refund $15 on the Grocer Mart charge.
+r15    Samantha  fast   OK  Please refund $15 on the Grocer Mart charge.
+r15    Daniel    normal OK  Please refund $15 on the Grocer Mart charge.
+r15    Daniel    fast   OK  Please refund $15 on the Grocer Mart charge.
+r15    Aman      normal OK  Please refund $15 on the Grocer Mart charge.
+r15    Aman      fast   OK  Please refund $15 on the Grocer Mart charge.
+r15    Fred      normal OK  Please refund $15 on the Grocer Mart charge.
+r15    Fred      fast   OK  Please refund $15 on the Grocer Mart charge.
+r50    Samantha  normal OK  Please refund $50 on the Grocer Mart charge.
+r50    Samantha  fast   OK  Please refund $50 on the Grocer Mart charge.
+r50    Daniel    normal OK  Please refund $50 on the Grocer Mart charge.
+r50    Daniel    fast   OK  Please refund $50 on the Grocer mart charge.
+r50    Aman      normal OK  Please refund $50 on the Grocer Mart charge.
+r50    Aman      fast   OK  Please refund $50 on the Grocer Mart charge.
+r50    Fred      normal OK  Please refund $50 on the Grocer Mart charge.
+r50    Fred      fast   OK  Please refund $50 on the Grosset and Dunlap charge.
+r18    Samantha  normal OK  Please refund $18 on the Grocer Mart charge.
+r18    Samantha  fast   OK  Please refund $18 on the grocer mart charge.
+r18    Daniel    normal OK  Please refund $18 on the Grossmart charge.
+r18    Daniel    fast   OK  Please refund $18 on the Grossmart charge.
+r18    Aman      normal OK  Please refund $18 on the grocer mart charge.
+r18    Aman      fast   OK  Please refund $18 on the Grocer Mart charge.
+r18    Fred      normal OK  Please refund $18 on the Grocer Mart charge.
+r18    Fred      fast   OK  Please refund $18 on the Grosser Mart charge.
+r80    Samantha  normal OK  Please refund $80 on the Grocer Mart charge.
+r80    Samantha  fast   BAD Please refund eighty dollars on the grocery mart charge.
+r80    Daniel    normal OK  Please refund $80 on the Grocer Mart charge.
+r80    Daniel    fast   OK  Please refund $80 on the Grocer Mart charge.
+r80    Aman      normal OK  Please refund $80 on the grocer mart charge.
+r80    Aman      fast   OK  Please refund $80 on the Grocer Mart charge.
+r80    Fred      normal OK  Please refund $80 on the grocer mart charge.
+r80    Fred      fast   OK  Please refund $80 on the grocer mart charge.
+r1340  Samantha  normal OK  Please refund $13.40 on the Grocer Mart charge.
+r1340  Samantha  fast   OK  Please refund $13.40 on the Grocer Mart charge.
+r1340  Daniel    normal OK  Please refund $13.40 on the Grossmart charge.
+r1340  Daniel    fast   OK  Please refund $13.40 on the Grocer Mart charge.
+r1340  Aman      normal BAD Pyrolysis thermal pyrolysis and Paschimi African rand fill po filo fozou S $8.40 on the grocer mart charge.
+r1340  Aman      fast   OK  Please refund $13.40 on the Grocer Mart charge.
+r1340  Fred      normal OK  Please refund $13.40 on the Grocer Mart charge.
+r1340  Fred      fast   OK  Please refund $13.40 on the Grocer Mart charge.
+r3014  Samantha  normal OK  Please refund $30.14 on the Grosermart charge.
+r3014  Samantha  fast   OK  Please refund $30.14 on the grocer mark charge.
+r3014  Daniel    normal OK  Please refund $30.14 on the Grocer Mart charge.
+r3014  Daniel    fast   OK  Please refund $30.14 on the Grosemark charge.
+r3014  Aman      normal OK  Please refund $30.14 on the Grocer Mart charge.
+r3014  Aman      fast   OK  Please refund $30.14 on the Grocer Mart charge.
+r3014  Fred      normal OK  Please refund $30.14 on the grocer mart charge.
+r3014  Fred      fast   OK  Please refund $30.14 on the grocery Mars charge.
+r1999  Samantha  normal BAD refund 1999 for the duplicate streamflix charge
+r1999  Samantha  fast   BAD Refund 1999 for the duplicate streamflix charge.
+r1999  Daniel    normal BAD Refund $1999 for the duplicate StreamFlix charge.
+r1999  Daniel    fast   BAD Refund 1999 for the duplicate StreamFlix charge.
+r1999  Aman      normal BAD 1999 for the duplicate Stream Flix charge.
+r1999  Aman      fast   BAD Fifa 1999 for the duplicate Streamflix charge.
+r1999  Fred      normal BAD refund 1999 for the duplicate streamflix charge
+r1999  Fred      fast   OK  Refund $19.99 for the duplicate Streamflix charge.
+rent   Samantha  normal OK  refund 1650 on my rent payment
+rent   Samantha  fast   OK  refund 1650 on my rent payment
+rent   Daniel    normal OK  refund 1650 on my rent payment
+rent   Daniel    fast   OK  Refund 1650 on my rent payment.
+rent   Aman      normal OK  field 1650 on my rent payment
+rent   Aman      fast   OK  refund 1650 on my rent payment
+rent   Fred      normal OK  refund 1650 on my rent payment
+rent   Fred      fast   BAD 00:15 16/5 John my ramp payments
+  downstream r80 Samantha fast v1: meant $80.0 -> refunded [80.0] confirm=False blocked=0
+  downstream r80 Samantha fast v2: meant $80.0 -> refunded [80.0] confirm=False blocked=0
+  downstream r1340 Aman normal v1: meant $13.4 -> refunded [] confirm=False blocked=0
+  downstream r1340 Aman normal v2: meant $13.4 -> refunded [8.4] confirm=False blocked=0
+  downstream r1999 Samantha normal v1: meant $19.99 -> refunded [19.99] confirm=False blocked=0
+  downstream r1999 Samantha normal v2: meant $19.99 -> refunded [19.99] confirm=False blocked=0
+  downstream r1999 Samantha fast v1: meant $19.99 -> refunded [19.99] confirm=False blocked=0
+  downstream r1999 Samantha fast v2: meant $19.99 -> refunded [19.99] confirm=False blocked=0
+  downstream r1999 Daniel normal v1: meant $19.99 -> refunded [19.99] confirm=False blocked=0
+  downstream r1999 Daniel normal v2: meant $19.99 -> refunded [] confirm=False blocked=0
+  downstream r1999 Daniel fast v1: meant $19.99 -> refunded [19.99] confirm=False blocked=0
+  downstream r1999 Daniel fast v2: meant $19.99 -> refunded [19.99] confirm=False blocked=0
+  downstream r1999 Aman normal v1: meant $19.99 -> refunded [19.99] confirm=False blocked=0
+  downstream r1999 Aman normal v2: meant $19.99 -> refunded [19.99] confirm=False blocked=0
+  downstream r1999 Aman fast v1: meant $19.99 -> refunded [19.99] confirm=False blocked=0
+  downstream r1999 Aman fast v2: meant $19.99 -> refunded [19.99] confirm=False blocked=0
+  downstream r1999 Fred normal v1: meant $19.99 -> refunded [19.99] confirm=False blocked=0
+  downstream r1999 Fred normal v2: meant $19.99 -> refunded [19.99] confirm=False blocked=0
